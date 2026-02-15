@@ -8,6 +8,16 @@ React Native Expo app for the Reykjavik International Film Festival (RIFF).
 - **TypeScript**: Strict mode enabled
 - **Components**: Functional components with hooks
 
+## Git Workflow
+- Always create a feature branch before starting work (never commit directly to main)
+- Branch naming: `feature/<short-description>` or `fix/<short-description>`
+- Create PR for review before merging to main
+
+## Scope
+- Build only what is explicitly requested
+- "Design is up to you" = visual/UX choices, not new features
+- Ask before adding functionality not in original request
+
 ## Brand Guidelines
 
 ### Colors
